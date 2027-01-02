@@ -75,8 +75,8 @@ extern "C" {
 /* ── Version ────────────────────────────────────────────────────────────── */
 
 #define MONGRELDB_C_VERSION_MAJOR 0
-#define MONGRELDB_C_VERSION_MINOR 71
-#define MONGRELDB_C_VERSION_PATCH 1
+#define MONGRELDB_C_VERSION_MINOR 72
+#define MONGRELDB_C_VERSION_PATCH 0
 
 /* ── Error codes ────────────────────────────────────────────────────────── */
 /*
